@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.svg" alt="AKASH // SKY — Engineering digital and physical experiences" width="100%" />
+  <img src="./banner.svg?v=20261201-final-layout" alt="AKASH // SKY — Engineering digital and physical experiences" width="100%" />
 </p>
 
 <p align="center">
@@ -115,12 +115,15 @@ I work across the stack, from interface behavior and backend architecture to mob
 ### / 03 — LIVE TELEMETRY
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AKASH02-byte&show_icons=true&hide_border=true&bg_color=0A0A0F&title_color=00F5D4&icon_color=7B2CBF&text_color=C9D1D9&ring_color=00F5D4" alt="GitHub stats"/>
-  <img height="165" src="https://streak-stats.demolab.com?user=AKASH02-byte&hide_border=true&background=0A0A0F&ring=00F5D4&fire=7B2CBF&currStreakLabel=00F5D4&sideLabels=C9D1D9&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E" alt="GitHub streak"/>
+  <img src="./assets/userstats.svg" width="100%" alt="Self-hosted GitHub statistics for AKASH02-byte" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AKASH02-byte&bg_color=0A0A0F&color=C9D1D9&line=00F5D4&point=7B2CBF&area=true&area_color=7B2CBF&hide_border=true" width="100%" alt="GitHub contribution activity graph"/>
+  <img src="./assets/contributions.dark.svg" width="100%" alt="Self-hosted GitHub contribution calendar and streak for AKASH02-byte" />
+</p>
+
+<p align="center">
+  <sub>GENERATED IN-REPOSITORY · REFRESHED DAILY BY GITHUB ACTIONS</sub>
 </p>
 
 ### / 04 — FIND ME IN THE NETWORK
