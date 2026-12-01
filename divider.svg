@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="72" viewBox="0 0 1200 72" role="img" aria-label="Pixel circuitry divider">
+  <rect width="1200" height="72" fill="#0A0A0F"/>
+  <path d="M0 36H300L324 12H420L444 36H756L780 60H876L900 36H1200" fill="none" stroke="#00F5D4" stroke-width="2" opacity=".8"/>
+  <path d="M0 44H280L304 20H400M800 52H880L904 28H1200" fill="none" stroke="#7B2CBF" stroke-width="2" opacity=".7"/>
+  <g fill="#00F5D4">
+    <rect x="316" y="4" width="8" height="8"/><rect x="420" y="4" width="8" height="8"/>
+    <rect x="772" y="52" width="8" height="8"/><rect x="876" y="52" width="8" height="8"/>
+    <rect x="590" y="30" width="8" height="8"/><rect x="602" y="30" width="8" height="8"/>
+  </g>
+  <g fill="#7B2CBF">
+    <rect x="100" y="32" width="8" height="8"/><rect x="1092" y="32" width="8" height="8"/>
+    <rect x="564" y="30" width="8" height="8"/><rect x="628" y="30" width="8" height="8"/>
+  </g>
+</svg>
