@@ -77,7 +77,8 @@
     </g>
 
     <!-- Isometric voxel face: extrusion first, +4px X/Y offset -->
-    <g transform="translate(790 53)">\n      <g class="float">
+    <g transform="translate(790 53)">
+      <g class="float">
       <!-- Deep violet rear extrusion -->
       <path d="M64 39H178V51H202V75H214V159H202V183H178V195H64V183H40V159H28V75H40V51H64Z"
             transform="translate(8 8)" fill="#241033" stroke="#7B2CBF" stroke-width="3"/>
