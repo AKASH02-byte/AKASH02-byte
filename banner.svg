@@ -52,7 +52,7 @@
     <g class="mono" fill="#00F5D4" font-size="10" letter-spacing="2" opacity=".78">
       <text x="54" y="59">AKASH.D / 02-BYTE</text>
       <text x="1036" y="59">SYS // ONLINE</text>
-      <text x="54" y="270">BUILDING WITH INTENT</text>
+      <text x="54" y="270" opacity="0">BUILDING WITH INTENT</text>
       <text x="1045" y="270">IND / 2026</text>
     </g>
 
@@ -78,7 +78,7 @@
     </g>
 
     <!-- Isometric voxel face: extrusion first, +4px X/Y offset -->
-    <g class="float" transform="translate(790 53)">
+    <g transform="translate(790 53)">\n      <g class="float">
       <!-- Deep violet rear extrusion -->
       <path d="M64 39H178V51H202V75H214V159H202V183H178V195H64V183H40V159H28V75H40V51H64Z"
             transform="translate(8 8)" fill="#241033" stroke="#7B2CBF" stroke-width="3"/>
@@ -116,6 +116,7 @@
       <g clip-path="url(#visorClip)">
         <path class="sweep" d="M20 92H220" stroke="#E8FFFB" stroke-width="3" opacity=".95" filter="url(#cyanGlow)"/>
         <path d="M20 111H220M20 135H220" stroke="#00F5D4" stroke-opacity=".12"/>
+      </g>
       </g>
     </g>
 
