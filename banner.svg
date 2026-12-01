@@ -1,136 +1,131 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc" preserveAspectRatio="xMidYMid meet">
   <title id="title">AKASH // SKY — Systems online</title>
-  <desc id="desc">A dark obsidian cybernetic pixel visor with cyan and violet voxel details and the title AKASH slash slash SKY.</desc>
+  <desc id="desc">Obsidian cyberpunk profile banner with a centered, three-tone voxel visor and AKASH // SKY typography.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0A0A0F"/>
-      <stop offset=".56" stop-color="#12121A"/>
-      <stop offset="1" stop-color="#090910"/>
+      <stop offset="0" stop-color="#0A0A0F"/><stop offset=".56" stop-color="#12121A"/><stop offset="1" stop-color="#090910"/>
     </linearGradient>
-    <linearGradient id="visor" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#00F5D4" stop-opacity=".95"/>
-      <stop offset=".55" stop-color="#00B8C8" stop-opacity=".78"/>
-      <stop offset="1" stop-color="#7B2CBF" stop-opacity=".95"/>
+    <linearGradient id="cyanFace" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#74FFF0"/><stop offset=".48" stop-color="#00F5D4"/><stop offset="1" stop-color="#008F9D"/>
+    </linearGradient>
+    <linearGradient id="violetSide" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9A55D8"/><stop offset="1" stop-color="#42106E"/>
     </linearGradient>
     <linearGradient id="type" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#E8FFFB"/>
-      <stop offset=".55" stop-color="#00F5D4"/>
-      <stop offset="1" stop-color="#B58BFF"/>
+      <stop offset="0" stop-color="#E8FFFB"/><stop offset=".6" stop-color="#00F5D4"/><stop offset="1" stop-color="#C9A6FF"/>
     </linearGradient>
-    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M24 0H0V24" fill="none" stroke="#7B2CBF" stroke-opacity=".15" stroke-width="1"/>
-      <circle cx="1" cy="1" r="1" fill="#00F5D4" fill-opacity=".22"/>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#7B2CBF" stroke-opacity=".14"/>
+      <circle cx="1" cy="1" r="1" fill="#00F5D4" fill-opacity=".18"/>
     </pattern>
-    <filter id="glowC" x="-100%" y="-100%" width="300%" height="300%">
-      <feGaussianBlur stdDeviation="5" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    <filter id="cyanGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-    <filter id="glowV" x="-100%" y="-100%" width="300%" height="300%">
-      <feGaussianBlur stdDeviation="7" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    <filter id="violetGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-    <clipPath id="screen"><rect x="0" y="0" width="1200" height="420" rx="22"/></clipPath>
+    <clipPath id="frame"><rect width="1200" height="320" rx="18"/></clipPath>
+    <clipPath id="visorClip"><path d="M60 35H174V47H198V71H210V155H198V179H174V191H60V179H36V155H24V71H36V47H60Z"/></clipPath>
   </defs>
-
   <style>
-    .mono { font-family: 'SFMono-Regular',Consolas,'Liberation Mono',monospace; }
-    .float { animation: float 5s ease-in-out infinite; transform-box:fill-box; transform-origin:center; }
-    .float2 { animation: float 6.5s ease-in-out infinite reverse; transform-box:fill-box; transform-origin:center; }
-    .pulse { animation: pulse 2.8s ease-in-out infinite; }
-    .scan { animation: scan 4.8s linear infinite; }
-    .blink { animation: blink 3.2s steps(2,end) infinite; }
-    .glitch { animation: glitch 6s steps(1,end) infinite; }
-    @keyframes float { 0%,100% { transform:translateY(0px); } 50% { transform:translateY(-7px); } }
-    @keyframes pulse { 0%,100% { opacity:.62; } 50% { opacity:1; } }
-    @keyframes scan { 0% { transform:translateY(-70px); opacity:0; } 15% { opacity:.7; } 85% { opacity:.7; } 100% { transform:translateY(170px); opacity:0; } }
-    @keyframes blink { 0%,92%,100% { opacity:1; } 94%,97% { opacity:.3; } }
-    @keyframes glitch { 0%,93%,100% { transform:translateX(0); opacity:1; } 94% { transform:translateX(3px); opacity:.6; } 95% { transform:translateX(-2px); opacity:1; } }
-    @media (prefers-reduced-motion: reduce) {
-      .float,.float2,.pulse,.scan,.blink,.glitch { animation:none; }
-    }
+    .mono{font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+    .float{animation:float 5.5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+    .float2{animation:float 7s ease-in-out infinite reverse;transform-box:fill-box;transform-origin:center}
+    .pulse{animation:pulse 2.6s ease-in-out infinite}
+    .sweep{animation:sweep 3.8s linear infinite}
+    .glitch{animation:glitch 7s steps(1,end) infinite}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+    @keyframes pulse{0%,100%{opacity:.72}50%{opacity:1}}
+    @keyframes sweep{0%{transform:translateY(-20px);opacity:0}12%{opacity:.85}88%{opacity:.85}100%{transform:translateY(145px);opacity:0}}
+    @keyframes glitch{0%,96%,100%{transform:translateX(0)}97%{transform:translateX(2px)}98%{transform:translateX(-2px)}}
+    @media(prefers-reduced-motion:reduce){.float,.float2,.pulse,.sweep,.glitch{animation:none}}
   </style>
 
-  <g clip-path="url(#screen)">
-    <rect width="1200" height="420" fill="url(#bg)"/>
-    <rect width="1200" height="420" fill="url(#grid)"/>
-    <path d="M0 310H1200M0 314H1200" stroke="#00F5D4" stroke-opacity=".09"/>
-    <path d="M36 36H1164V384H36Z" fill="none" stroke="#00F5D4" stroke-opacity=".32"/>
-    <path d="M48 48H1152V372H48Z" fill="none" stroke="#7B2CBF" stroke-opacity=".23"/>
-    <path d="M0 88H230M970 88H1200M0 332H250M950 332H1200" stroke="#7B2CBF" stroke-width="2" stroke-opacity=".55"/>
-    <g class="mono" fill="#00F5D4" font-size="11" letter-spacing="2" opacity=".72">
-      <text x="62" y="70">AKASH.D / ID: 02-BYTE</text>
-      <text x="1032" y="70">SYS // ONLINE</text>
-      <text x="62" y="354">BUILDING WITH INTENT</text>
-      <text x="1017" y="354">IND / 2026</text>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+    <path d="M28 28H1172V292H28Z" fill="none" stroke="#00F5D4" stroke-opacity=".28"/>
+    <path d="M40 40H1160V280H40Z" fill="none" stroke="#7B2CBF" stroke-opacity=".22"/>
+    <path d="M0 76H210M990 76H1200M0 252H210M990 252H1200" stroke="#7B2CBF" stroke-opacity=".55" stroke-width="2"/>
+
+    <g class="mono" fill="#00F5D4" font-size="10" letter-spacing="2" opacity=".78">
+      <text x="54" y="59">AKASH.D / 02-BYTE</text>
+      <text x="1036" y="59">SYS // ONLINE</text>
+      <text x="54" y="270">BUILDING WITH INTENT</text>
+      <text x="1045" y="270">IND / 2026</text>
     </g>
 
-    <!-- Pixel debris -->
-    <g fill="#00F5D4" opacity=".65">
-      <rect class="float" x="155" y="132" width="8" height="8"/>
-      <rect class="float2" x="194" y="246" width="5" height="5"/>
-      <rect class="float" x="445" y="105" width="6" height="6"/>
-      <rect class="float2" x="880" y="124" width="7" height="7"/>
-      <rect class="float" x="1020" y="260" width="5" height="5"/>
-      <rect class="float2" x="965" y="190" width="8" height="8"/>
+    <!-- Pixel atmosphere -->
+    <g fill="#00F5D4" opacity=".72">
+      <rect class="float" x="285" y="94" width="7" height="7"/><rect class="float2" x="370" y="216" width="5" height="5"/>
+      <rect class="float" x="650" y="70" width="6" height="6"/><rect class="float2" x="1020" y="112" width="7" height="7"/>
+      <rect class="float" x="1080" y="204" width="5" height="5"/>
     </g>
-    <g fill="#7B2CBF" opacity=".8">
-      <rect class="float2" x="130" y="224" width="9" height="9"/>
-      <rect class="float" x="410" y="276" width="6" height="6"/>
-      <rect class="float2" x="910" y="282" width="10" height="10"/>
-      <rect class="float" x="1080" y="151" width="6" height="6"/>
+    <g fill="#7B2CBF" opacity=".9">
+      <rect class="float2" x="245" y="190" width="8" height="8"/><rect class="float" x="700" y="222" width="6" height="6"/>
+      <rect class="float2" x="955" y="98" width="8" height="8"/>
     </g>
 
-    <!-- Voxel visor / cybernetic face -->
-    <g class="float" transform="translate(710 105)">
-      <path d="M82 6H198V24H222V48H246V166H222V190H198V214H82V190H58V166H34V48H58V24H82Z"
-            fill="#10101A" stroke="#7B2CBF" stroke-width="3" stroke-opacity=".95"/>
-      <path d="M82 24H198V42H222V66H234V154H210V178H186V196H94V178H70V154H46V66H70V42H82Z"
-            fill="#171724" stroke="#00F5D4" stroke-width="2" stroke-opacity=".75"/>
-      <path d="M70 66H94V54H186V66H210V90H222V142H198V166H174V178H106V166H82V142H58V90H70Z"
-            fill="#0A0A0F" stroke="#00F5D4" stroke-opacity=".45"/>
-      <g class="pulse" filter="url(#glowC)">
-        <path d="M75 94H135V118H123V130H87V118H75Z" fill="url(#visor)"/>
-        <path d="M153 94H213V118H201V130H165V118H153Z" fill="url(#visor)"/>
-      </g>
-      <path d="M135 142H153V154H135Z" fill="#7B2CBF" filter="url(#glowV)"/>
-      <path d="M105 178H177V190H105Z" fill="#7B2CBF" opacity=".85"/>
-      <!-- voxel edge blocks -->
+    <!-- Typography: fixed safe area on the left -->
+    <g transform="translate(84 94)">
+      <text class="mono" fill="#A984E8" font-size="11" letter-spacing="4">FULL-STACK / IOS / SYSTEMS</text>
+      <text class="mono glitch" x="0" y="72" fill="url(#type)" font-size="62" font-weight="800" letter-spacing="-3">AKASH</text>
+      <text class="mono" x="0" y="119" fill="#E8FFFB" font-size="39" font-weight="700" letter-spacing="5">// SKY</text>
+      <path d="M0 139H490" stroke="#00F5D4" stroke-width="2" opacity=".9"/>
+      <path d="M0 146H310" stroke="#7B2CBF" stroke-width="2" opacity=".85"/>
+      <text class="mono" x="0" y="177" fill="#A8A8B8" font-size="12" letter-spacing="1.8">ENGINEERING DIGITAL + PHYSICAL EXPERIENCES</text>
+    </g>
+
+    <!-- Isometric voxel face: extrusion first, +4px X/Y offset -->
+    <g class="float" transform="translate(790 53)">
+      <!-- Deep violet rear extrusion -->
+      <path d="M64 39H178V51H202V75H214V159H202V183H178V195H64V183H40V159H28V75H40V51H64Z"
+            transform="translate(8 8)" fill="#241033" stroke="#7B2CBF" stroke-width="3"/>
+      <path d="M64 39H178V51H202V75H214V159H202V183H178V195H64V183H40V159H28V75H40V51H64Z"
+            transform="translate(4 4)" fill="url(#violetSide)" opacity=".98"/>
+      <!-- Cyan front planes -->
+      <path d="M60 35H174V47H198V71H210V155H198V179H174V191H60V179H36V155H24V71H36V47H60Z"
+            fill="#10101A" stroke="#00F5D4" stroke-width="2.5"/>
+      <path d="M60 47H174V59H186V71H198V155H186V167H174V179H60V167H48V155H36V71H48V59H60Z"
+            fill="url(#cyanFace)" opacity=".18"/>
+      <!-- Pixel panel blocks -->
       <g fill="#00F5D4">
-        <rect x="34" y="48" width="24" height="24" opacity=".9"/>
-        <rect x="58" y="24" width="24" height="24" opacity=".65"/>
-        <rect x="198" y="24" width="24" height="24" opacity=".8"/>
-        <rect x="222" y="48" width="24" height="24" opacity=".55"/>
-        <rect x="34" y="142" width="24" height="24" opacity=".45"/>
+        <rect x="24" y="71" width="24" height="24"/><rect x="36" y="47" width="24" height="24"/>
+        <rect x="174" y="47" width="24" height="24"/><rect x="198" y="71" width="12" height="24"/>
+        <rect x="24" y="131" width="24" height="24" opacity=".8"/>
       </g>
       <g fill="#7B2CBF">
-        <rect x="58" y="166" width="24" height="24"/>
-        <rect x="198" y="166" width="24" height="24"/>
-        <rect x="82" y="190" width="24" height="24"/>
-        <rect x="174" y="190" width="24" height="24"/>
+        <rect x="48" y="167" width="24" height="24"/><rect x="174" y="167" width="24" height="24"/>
+        <rect x="72" y="179" width="24" height="12"/><rect x="150" y="179" width="24" height="12"/>
       </g>
-      <path d="M47 86H233" stroke="#00F5D4" stroke-opacity=".35" stroke-width="1"/>
-      <path class="scan" d="M48 90H232" stroke="#E8FFFB" stroke-width="2" stroke-opacity=".8" filter="url(#glowC)"/>
+      <!-- Face plane -->
+      <path d="M60 71H84V59H150V71H174V95H186V131H174V155H150V167H84V155H60V131H48V95H60Z"
+            fill="#0A0A0F" stroke="#00F5D4" stroke-opacity=".62" stroke-width="2"/>
+      <!-- Cyan visor eyes -->
+      <g class="pulse" filter="url(#cyanGlow)">
+        <path d="M60 98H114V116H102V128H72V116H60Z" fill="#00F5D4"/>
+        <path d="M132 98H186V116H174V128H144V116H132Z" fill="#00F5D4"/>
+      </g>
+      <path d="M114 140H132V152H114Z" fill="#7B2CBF" filter="url(#violetGlow)"/>
+      <path d="M90 161H156V173H90Z" fill="#42106E"/>
+      <!-- Bright front-edge highlights and block facets -->
+      <path d="M60 35H174M24 71V155M198 71V155" stroke="#B8FFF7" stroke-opacity=".78" stroke-width="2"/>
+      <path d="M174 35L182 43V51H174Z M198 59L210 71H198Z" fill="#7B2CBF"/>
+      <!-- Vertical scanline clipped to visor -->
+      <g clip-path="url(#visorClip)">
+        <path class="sweep" d="M20 92H220" stroke="#E8FFFB" stroke-width="3" opacity=".95" filter="url(#cyanGlow)"/>
+        <path d="M20 111H220M20 135H220" stroke="#00F5D4" stroke-opacity=".12"/>
+      </g>
     </g>
 
-    <!-- Main identity -->
-    <g transform="translate(92 144)">
-      <text class="mono" fill="#7B2CBF" font-size="13" letter-spacing="5">FULL-STACK / IOS / SYSTEMS</text>
-      <text class="mono glitch" x="0" y="76" fill="url(#type)" font-size="58" font-weight="800" letter-spacing="-2">AKASH</text>
-      <text class="mono" x="0" y="126" fill="#E8FFFB" font-size="35" font-weight="700" letter-spacing="5">// SKY</text>
-      <path d="M0 148H440" stroke="#00F5D4" stroke-width="2" opacity=".85"/>
-      <path d="M0 155H280" stroke="#7B2CBF" stroke-width="2" opacity=".75"/>
-      <text class="mono" x="0" y="188" fill="#A8A8B8" font-size="14" letter-spacing="2">ENGINEERING DIGITAL + PHYSICAL EXPERIENCES</text>
+    <g class="mono" fill="#00F5D4" font-size="10" letter-spacing="1.5" opacity=".78">
+      <text x="508" y="286">[ CONNECTED ]</text>
+      <text x="635" y="286" fill="#A984E8">[ CREATING ]</text>
     </g>
-
-    <!-- Tiny HUD ticks -->
-    <g stroke="#00F5D4" stroke-width="2" opacity=".75">
-      <path d="M62 104V120M70 112H54M1138 104V120M1130 112H1146"/>
-      <path d="M62 300V316M70 308H54M1138 300V316M1130 308H1146"/>
-    </g>
-    <g class="mono blink" fill="#00F5D4" font-size="10" letter-spacing="1">
-      <text x="500" y="386">[ CONNECTED ]</text>
-      <text x="625" y="386" fill="#7B2CBF">[ CREATING ]</text>
+    <g stroke="#00F5D4" stroke-width="2" opacity=".7">
+      <path d="M48 92V106M55 99H41M1152 92V106M1159 99H1145"/>
+      <path d="M48 226V240M55 233H41M1152 226V240M1159 233H1145"/>
     </g>
   </g>
 </svg>
