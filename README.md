@@ -120,7 +120,7 @@ I work across the stack, from interface behavior and backend architecture to mob
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AKASH02-byte&bg_color=0A0A0F&color=C9D1D9&line=00F5D4&point=7B2CBF&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AKASH02-byte&bg_color=0A0A0F&color=C9D1D9&line=00F5D4&point=7B2CBF&area=true&area_color=7B2CBF&hide_border=true" width="100%" alt="GitHub contribution activity graph"/>
 </p>
 
 ### / 04 — FIND ME IN THE NETWORK
