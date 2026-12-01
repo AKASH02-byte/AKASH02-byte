@@ -119,9 +119,46 @@
       </g>
     </g>
 
-    <g class="mono" fill="#00F5D4" font-size="10" letter-spacing="1.5" opacity=".78">
-      <text x="508" y="286">[ CONNECTED ]</text>
-      <text x="635" y="286" fill="#A984E8">[ CREATING ]</text>
+    <!-- Compact signal readout in the right-side negative space -->
+    <g transform="translate(1018 99)">
+      <rect x="0" y="0" width="132" height="126" rx="5" fill="#0A0A0F" fill-opacity=".88" stroke="#7B2CBF" stroke-opacity=".72"/>
+      <path d="M0 25H132" stroke="#00F5D4" stroke-opacity=".42"/>
+      <g class="mono" font-size="8" letter-spacing="1.2">
+        <text x="10" y="16" fill="#00F5D4">FIELD / 01</text>
+        <text x="10" y="43" fill="#A8A8B8">STACK TRACE</text>
+        <text x="10" y="57" fill="#E8FFFB" font-size="10">WEB + IOS</text>
+        <text x="10" y="77" fill="#A8A8B8">SIGNAL / LIVE</text>
+      </g>
+      <path d="M10 96H22L28 87L35 108L43 92L50 96H61L68 82L75 108L83 91L91 96H103L110 87L117 96H122"
+            fill="none" stroke="#00F5D4" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" filter="url(#cyanGlow)"/>
+      <path d="M10 111H122" stroke="#7B2CBF" stroke-opacity=".75"/>
+      <g fill="#00F5D4">
+        <rect x="10" y="118" width="5" height="3"/><rect x="19" y="118" width="5" height="3" opacity=".7"/>
+        <rect x="28" y="118" width="5" height="3" opacity=".45"/>
+      </g>
+      <text class="mono" x="122" y="121" fill="#C9A6FF" font-size="7" text-anchor="end" letter-spacing=".7">NODE / 02</text>
+    </g>
+
+    <!-- Fine circuit traces tie the readout into the voxel hardware -->
+    <g fill="none" stroke="#00F5D4" stroke-width="1.4" stroke-opacity=".58">
+      <path d="M1007 145H1012L1018 151"/>
+      <path d="M1009 161H1014L1018 165"/>
+    </g>
+    <g fill="#7B2CBF">
+      <rect x="1005" y="142" width="4" height="4"/>
+      <rect x="1007" y="159" width="4" height="4"/>
+    </g>
+
+    <!-- Higher-contrast status indicators -->
+    <g>
+      <rect x="478" y="260" width="144" height="28" rx="4" fill="#0A0A0F" stroke="#00F5D4" stroke-opacity=".85"/>
+      <rect x="632" y="260" width="144" height="28" rx="4" fill="#0A0A0F" stroke="#7B2CBF" stroke-opacity=".95"/>
+      <circle cx="492" cy="274" r="3" fill="#00F5D4" filter="url(#cyanGlow)"/>
+      <circle cx="646" cy="274" r="3" fill="#B58BFF" filter="url(#violetGlow)"/>
+      <g class="mono" font-size="10" font-weight="700" letter-spacing="1.1">
+        <text x="502" y="278" fill="#E8FFFB">CONNECTED</text>
+        <text x="656" y="278" fill="#E2D3FF">CREATING</text>
+      </g>
     </g>
     <g stroke="#00F5D4" stroke-width="2" opacity=".7">
       <path d="M48 92V106M55 99H41M1152 92V106M1159 99H1145"/>
