@@ -26,17 +26,17 @@
 
 ```text
 ┌─ AKASH.OS ───────────────────────────────────────────────────────────────┐
-│  IDENTITY   B.Tech Computer Science & Engineering / Alliance University │
+│  IDENTITY   B.Tech Computer Science & Engineering / Alliance University  │
 │  MODE       BUILD · EXPERIMENT · SHIP                                    │
-│  FOCUS      Full-stack products / iOS experiences / connected hardware  │
+│  FOCUS      Full-stack products / iOS experiences / connected hardware   │
 │  LEAD       Smart India Hackathon team                                   │
-│  COMMUNITY  iOS Club Executive · Microsoft Learn Student Ambassador     │
-├─────────────────────────────────────────────────────────────────────────┤
+│  COMMUNITY  iOS Club Executive · Campus Ambassador                       │
+├─────────────────────────────────────────────────────────────────────────-┤
 │  CURRENT SIGNALS                                                         │
-│  [BUILD]    Interactive web systems, dashboards and product interfaces  │
-│  [EXPLORE]  Swift, applied AI, sensor systems and cloud-connected apps  │
-│  [LEAD]     Collaborative engineering, campus tech and hackathon work  │
-└─────────────────────────────────────────────────────────────────────────┘
+│  [BUILD]    Interactive web systems, dashboards and product interfaces   │
+│  [EXPLORE]  Swift, applied AI, sensor systems and cloud-connected apps   │
+│  [LEAD]     Collaborative engineering, campus tech and hackathon work    │
+└─────────────────────────────────────────────────────────────────────────-┘
 ```
 
 I work across the stack, from interface behavior and backend architecture to mobile apps and hardware-connected prototypes. I care about the details users feel: useful motion, clear information hierarchy, reliable systems, and interfaces that behave as thoughtfully as they look.
