@@ -15,7 +15,7 @@
   <a href="mailto:dapalapurakash02@gmail.com">EMAIL</a> &nbsp; / &nbsp;
   <a href="https://www.linkedin.com/in/akash-dapalapur/">LINKEDIN</a> &nbsp; / &nbsp;
   <a href="https://leetcode.com/u/akash_d2/">LEETCODE</a> &nbsp; / &nbsp;
-  <a href="https://www.instagram.com/sky__2dx/">INSTAGRAM</a> &nbsp; / &nbsp;
+  <a href="https://www.instagram.com/izqora/">INSTAGRAM</a> &nbsp; / &nbsp;
   <a href="https://x.com/ADapalapur49297">X</a> &nbsp; / &nbsp;
   <a href="https://www.hackerrank.com/dapalapurakash02">HACKERRANK</a>
 </p>
