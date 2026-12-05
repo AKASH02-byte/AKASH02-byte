@@ -132,7 +132,7 @@ I work across the stack, from interface behavior and backend architecture to mob
   <a href="mailto:dapalapurakash02@gmail.com"><img src="https://img.shields.io/badge/EMAIL-12121A?style=for-the-badge&logo=gmail&logoColor=00F5D4" alt="Email"/></a>
   <a href="https://www.linkedin.com/in/akash-dapalapur/"><img src="https://img.shields.io/badge/LINKEDIN-12121A?style=for-the-badge&logo=linkedin&logoColor=00F5D4" alt="LinkedIn"/></a>
   <a href="https://leetcode.com/u/akash_d2/"><img src="https://img.shields.io/badge/LEETCODE-12121A?style=for-the-badge&logo=leetcode&logoColor=00F5D4" alt="LeetCode"/></a>
-  <a href="https://www.instagram.com/sky__2dx/"><img src="https://img.shields.io/badge/INSTAGRAM-12121A?style=for-the-badge&logo=instagram&logoColor=00F5D4" alt="Instagram"/></a>
+  <a href="https://www.instagram.com/izqora/"><img src="https://img.shields.io/badge/INSTAGRAM-12121A?style=for-the-badge&logo=instagram&logoColor=00F5D4" alt="Instagram"/></a>
   <a href="https://x.com/ADapalapur49297"><img src="https://img.shields.io/badge/X-12121A?style=for-the-badge&logo=x&logoColor=00F5D4" alt="X"/></a>
   <a href="https://www.hackerrank.com/dapalapurakash02"><img src="https://img.shields.io/badge/HACKERRANK-12121A?style=for-the-badge&logo=hackerrank&logoColor=00F5D4" alt="HackerRank"/></a>
 </p>
