@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <code>AKASH DHASHARATH DAPALAPUR</code> &nbsp;·&nbsp; <code>AKASH02-byte</code> &nbsp;·&nbsp; <code>SKY</code>
+  <code>AKASH DHASHARATH DAPALAPUR</code>  &nbsp;·&nbsp; <code>SKY</code>
 </p>
 
 <p align="center">
