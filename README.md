@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <strong>B.Tech CSE @ Alliance University</strong><br/>
+  <strong>B.Tech in CSE @ Alliance University</strong><br/>
   Full-Stack Web Developer · iOS Club Executive · Smart India Hackathon Team Leader · Student Ambassador
 </p>
 
